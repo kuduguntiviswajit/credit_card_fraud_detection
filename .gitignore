@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+
+# Data files (too large for GitHub)
+data/raw/
+archive (15)/
+
+# Model files (too large for GitHub)
+models/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
